@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+c980c28d270227511a36b3e79919c073312db20b9e51f663f5163e23ec81d472  sc_photography_recommended_win_lin_v1.0.0.zip
+a613854d2983fe29a7b7663356601dfc8b0432a5628a8b44e675a1a70a1d5b86  install_photography_recommended.ps1
